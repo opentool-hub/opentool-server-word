@@ -1,0 +1,8 @@
+   Compiling word-engine-probe v0.1.0 (./research/probe)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.57s
+     Running `research/probe/target/debug/word-engine-probe research`
+
+thread 'main' (20116665) panicked at $CARGO_HOME/registry/src/index.crates.io-1949cf8c6b5b557f/docx-rs-0.4.22/src/documents/elements/run.rs:401:45:
+internal error: entered unreachable code
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Probe completed: 14 fixtures

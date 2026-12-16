@@ -1,0 +1,3175 @@
+{
+  "alternate_prefix": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": []
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      }
+    }
+  },
+  "combined": {
+    "original_shape": {
+      "paragraphs": 7,
+      "tables": 1,
+      "drawings": 1,
+      "media": 1,
+      "opaque_sentinel": true,
+      "body_text": [
+        "TARGET",
+        "Heading One",
+        "Heading Two",
+        "CELL-A",
+        "CELL-B",
+        "UNTOUCHED-BOLD",
+        "UNTOUCHED-ITALIC"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [
+          "customXml/item1.xml",
+          "word/media/pixel.png"
+        ],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/_rels/footer1.xml.rels",
+          "word/_rels/header1.xml.rels",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/media/",
+          "word/media/rIdImage.png",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 8,
+          "tables": 1,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two",
+            "CELL-A",
+            "CELL-B",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [
+          "customXml/item1.xml",
+          "word/media/pixel.png"
+        ],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/_rels/footer1.xml.rels",
+          "word/_rels/header1.xml.rels",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/media/",
+          "word/media/rIdImage.png",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 7,
+          "tables": 1,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two",
+            "CELL-A",
+            "CELL-B",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 7,
+          "tables": 1,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": true,
+          "body_text": [
+            "REPLACED",
+            "Heading One",
+            "Heading Two",
+            "CELL-A",
+            "CELL-B",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 7,
+          "tables": 1,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": true,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two",
+            "CELL-A",
+            "CELL-B",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 7,
+          "tables": 1,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": true,
+          "body_text": [
+            "REPLACED",
+            "Heading One",
+            "Heading Two",
+            "CELL-A",
+            "CELL-B",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 7,
+          "tables": 1,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": true,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two",
+            "CELL-A",
+            "CELL-B",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 7,
+          "tables": 1,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": true,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two",
+            "CELL-A",
+            "CELL-B",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      }
+    }
+  },
+  "complex_styles": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET",
+        "UNTOUCHED-BOLD",
+        "UNTOUCHED-ITALIC"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      }
+    }
+  },
+  "cross_run": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "pre TA",
+        "RGET post",
+        "UNTOUCHED-BOLD",
+        "UNTOUCHED-ITALIC"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre REPLACED",
+            " post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre REPLACED",
+            " post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      }
+    }
+  },
+  "field_boundary": {
+    "original_shape": {
+      "paragraphs": 1,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TA",
+        "RGET"
+      ]
+    },
+    "outputs": {
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [
+          "word/styles.xml"
+        ],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/"
+        ],
+        "malformed_xml": [
+          "word/document.xml"
+        ],
+        "shape": {
+          "parse_error": "no element found: line 1, column 1098"
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            ""
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET"
+          ]
+        }
+      }
+    }
+  },
+  "header_footer": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/_rels/footer1.xml.rels",
+          "word/_rels/header1.xml.rels",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/_rels/footer1.xml.rels",
+          "word/_rels/header1.xml.rels",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/footer1.xml",
+          "word/header1.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/footer1.xml",
+          "word/header1.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      }
+    }
+  },
+  "headings": {
+    "original_shape": {
+      "paragraphs": 3,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET",
+        "Heading One",
+        "Heading Two"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 4,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "Heading One",
+            "Heading Two"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "Heading One",
+            "Heading Two"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "Heading One",
+            "Heading Two"
+          ]
+        }
+      }
+    }
+  },
+  "id_cross_run": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "pre TA",
+        "RGET post",
+        "UNTOUCHED-BOLD",
+        "UNTOUCHED-ITALIC"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre REPLACED",
+            " post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre REPLACED",
+            " post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "pre TA",
+            "RGET post",
+            "UNTOUCHED-BOLD",
+            "UNTOUCHED-ITALIC"
+          ]
+        }
+      }
+    }
+  },
+  "id_plain": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "openooxml.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      }
+    }
+  },
+  "image": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 1,
+      "media": 1,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [
+          "word/media/pixel.png"
+        ],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/media/",
+          "word/media/rIdImage.png",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [
+          "word/media/pixel.png"
+        ],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/media/",
+          "word/media/rIdImage.png",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/media/pixel.png",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 1,
+          "media": 1,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET"
+          ]
+        }
+      }
+    }
+  },
+  "plain": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      }
+    }
+  },
+  "tab_boundary": {
+    "original_shape": {
+      "paragraphs": 1,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TA",
+        "RGET"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            ""
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 1,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TA",
+            "RGET"
+          ]
+        }
+      }
+    }
+  },
+  "table": {
+    "original_shape": {
+      "paragraphs": 3,
+      "tables": 1,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": false,
+      "body_text": [
+        "TARGET",
+        "CELL-A",
+        "CELL-B"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 4,
+          "tables": 1,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "CELL-A",
+            "CELL-B",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 1,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "CELL-A",
+            "CELL-B"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 1,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "CELL-A",
+            "CELL-B"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 1,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "CELL-A",
+            "CELL-B"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 1,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "REPLACED",
+            "CELL-A",
+            "CELL-B"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 1,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "CELL-A",
+            "CELL-B"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 1,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "CELL-A",
+            "CELL-B"
+          ]
+        }
+      }
+    }
+  },
+  "unknown_xml": {
+    "original_shape": {
+      "paragraphs": 2,
+      "tables": 0,
+      "drawings": 0,
+      "media": 0,
+      "opaque_sentinel": true,
+      "body_text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    },
+    "outputs": {
+      "docx_rs.edit": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [
+          "customXml/item1.xml"
+        ],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 3,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED",
+            "APPENDED"
+          ]
+        }
+      },
+      "docx_rs.noop": {
+        "unchanged_parts": [],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "removed_parts": [
+          "customXml/item1.xml"
+        ],
+        "added_parts": [
+          "_rels/",
+          "docProps/",
+          "docProps/app.xml",
+          "docProps/custom.xml",
+          "word/",
+          "word/_rels/",
+          "word/comments.xml",
+          "word/commentsExtended.xml",
+          "word/fontTable.xml",
+          "word/footnotes.xml",
+          "word/numbering.xml",
+          "word/settings.xml"
+        ],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": false,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.edit": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": true,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "local_patch_spike.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": true,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.edit": {
+        "unchanged_parts": [
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": true,
+          "body_text": [
+            "REPLACED",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "office_oxide.noop": {
+        "unchanged_parts": [
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "word/_rels/document.xml.rels"
+        ],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": true,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      },
+      "openooxml.noop": {
+        "unchanged_parts": [
+          "[Content_Types].xml",
+          "_rels/.rels",
+          "customXml/item1.xml",
+          "docProps/core.xml",
+          "word/_rels/document.xml.rels",
+          "word/document.xml",
+          "word/styles.xml"
+        ],
+        "changed_parts": [],
+        "removed_parts": [],
+        "added_parts": [],
+        "malformed_xml": [],
+        "shape": {
+          "paragraphs": 2,
+          "tables": 0,
+          "drawings": 0,
+          "media": 0,
+          "opaque_sentinel": true,
+          "body_text": [
+            "TARGET",
+            "UNTOUCHED"
+          ]
+        }
+      }
+    }
+  }
+}

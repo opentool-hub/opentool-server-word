@@ -1,0 +1,1607 @@
+{
+  "functions": [
+    {
+      "description": "Create a DOCX working copy in OPENTOOL_WORKSPACE.",
+      "name": "word_create",
+      "parameters": [
+        {
+          "description": "Relative workspace path ending in .docx",
+          "name": "path",
+          "required": true,
+          "schema": {
+            "description": "Relative workspace path ending in .docx",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Document title",
+          "name": "title",
+          "required": false,
+          "schema": {
+            "description": "Document title",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Document author",
+          "name": "author",
+          "required": false,
+          "schema": {
+            "description": "Document author",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Allow replacement when explicitly saving",
+          "name": "overwrite",
+          "required": false,
+          "schema": {
+            "description": "Allow replacement when explicitly saving",
+            "type": "boolean"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "document_id": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Open a DOCX in a working session.",
+      "name": "word_open",
+      "parameters": [
+        {
+          "description": "Relative workspace path",
+          "name": "path",
+          "required": true,
+          "schema": {
+            "description": "Relative workspace path",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Open mode",
+          "name": "mode",
+          "required": false,
+          "schema": {
+            "description": "Open mode",
+            "enum": [
+              "edit",
+              "read_only"
+            ],
+            "type": "string"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "document_id": {
+              "type": "string"
+            },
+            "expected_revision": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Close a session; dirty sessions require discard=true.",
+      "name": "word_close",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Discard unsaved working changes",
+          "name": "discard",
+          "required": false,
+          "schema": {
+            "description": "Discard unsaved working changes",
+            "type": "boolean"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "closed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "closed"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Read core properties, counts, outline, and capabilities.",
+      "name": "word_info",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": false,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Relative path, for one-shot read-only info",
+          "name": "path",
+          "required": false,
+          "schema": {
+            "description": "Relative path, for one-shot read-only info",
+            "type": "string"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "image_count": {
+              "type": "integer"
+            },
+            "paragraph_count": {
+              "type": "integer"
+            },
+            "table_count": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "paragraph_count",
+            "table_count",
+            "image_count"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Read document blocks with JSON or Markdown output and pagination.",
+      "name": "word_read",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": false,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Relative path for a one-shot read",
+          "name": "path",
+          "required": false,
+          "schema": {
+            "description": "Relative path for a one-shot read",
+            "type": "string"
+          }
+        },
+        {
+          "description": "document, paragraphs, paragraph, heading, or table",
+          "name": "selector",
+          "required": false,
+          "schema": {
+            "description": "document, paragraphs, paragraph, heading, or table",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Output format",
+          "name": "format",
+          "required": false,
+          "schema": {
+            "description": "Output format",
+            "enum": [
+              "json",
+              "markdown"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Maximum blocks, at most 500",
+          "name": "limit",
+          "required": false,
+          "schema": {
+            "description": "Maximum blocks, at most 500",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Start block index",
+          "name": "offset",
+          "required": false,
+          "schema": {
+            "description": "Start block index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Output budget",
+          "name": "max_bytes",
+          "required": false,
+          "schema": {
+            "description": "Output budget",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Paragraph locator",
+          "name": "locator",
+          "required": false,
+          "schema": {
+            "description": "Paragraph locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Session revision",
+          "name": "expected_revision",
+          "required": false,
+          "schema": {
+            "description": "Session revision",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Heading title",
+          "name": "title",
+          "required": false,
+          "schema": {
+            "description": "Heading title",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Table index",
+          "name": "table_index",
+          "required": false,
+          "schema": {
+            "description": "Table index",
+            "type": "integer"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "items": {
+              "items": {
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "next_cursor": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "items"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Search visible text without crossing paragraph or tab boundaries.",
+      "name": "word_search",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": false,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Relative workspace path",
+          "name": "path",
+          "required": false,
+          "schema": {
+            "description": "Relative workspace path",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Literal case-sensitive search text",
+          "name": "query",
+          "required": true,
+          "schema": {
+            "description": "Literal case-sensitive search text",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Context characters",
+          "name": "context_chars",
+          "required": false,
+          "schema": {
+            "description": "Context characters",
+            "type": "integer"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "matches": {
+              "items": {
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "matches"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Replace text inside a paragraph or across the document. Batch changes commit together.",
+      "name": "word_replace",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Expected revision",
+          "name": "expected_revision",
+          "required": true,
+          "schema": {
+            "description": "Expected revision",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Paragraph locator for paragraph scope",
+          "name": "locator",
+          "required": false,
+          "schema": {
+            "description": "Paragraph locator for paragraph scope",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Replacement scope",
+          "name": "scope",
+          "required": false,
+          "schema": {
+            "description": "Replacement scope",
+            "enum": [
+              "paragraph",
+              "document"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "first or all matches",
+          "name": "mode",
+          "required": false,
+          "schema": {
+            "description": "first or all matches",
+            "enum": [
+              "first",
+              "all"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Text to replace",
+          "name": "find",
+          "required": false,
+          "schema": {
+            "description": "Text to replace",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Replacement text",
+          "name": "replace",
+          "required": false,
+          "schema": {
+            "description": "Replacement text",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Zero-based Unicode character offset from word_search; targets one match in the paragraph",
+          "name": "match_offset",
+          "required": false,
+          "schema": {
+            "description": "Zero-based Unicode character offset from word_search; targets one match in the paragraph",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Batch replacement rules",
+          "name": "replacements",
+          "required": false,
+          "schema": {
+            "description": "Batch replacement rules",
+            "items": {
+              "description": "Replacement rule",
+              "properties": {
+                "expected_count": {
+                  "type": "integer"
+                },
+                "find": {
+                  "type": "string"
+                },
+                "replace": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "find",
+                "replace"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "replacements": {
+              "type": "integer"
+            },
+            "revision": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "replacements",
+            "revision"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Insert, append, update, delete, or move a paragraph.",
+      "name": "word_paragraph",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Expected revision for changes",
+          "name": "expected_revision",
+          "required": true,
+          "schema": {
+            "description": "Expected revision for changes",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Operation",
+          "name": "action",
+          "required": true,
+          "schema": {
+            "description": "Operation",
+            "enum": [
+              "insert",
+              "append",
+              "update",
+              "delete",
+              "move"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Structured locator",
+          "name": "locator",
+          "required": false,
+          "schema": {
+            "description": "Structured locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Move target locator",
+          "name": "target",
+          "required": false,
+          "schema": {
+            "description": "Move target locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Text value",
+          "name": "text",
+          "required": false,
+          "schema": {
+            "description": "Text value",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Heading level 1..9",
+          "name": "level",
+          "required": false,
+          "schema": {
+            "description": "Heading level 1..9",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Table index",
+          "name": "table_index",
+          "required": false,
+          "schema": {
+            "description": "Table index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Row index",
+          "name": "row",
+          "required": false,
+          "schema": {
+            "description": "Row index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Column index",
+          "name": "column",
+          "required": false,
+          "schema": {
+            "description": "Column index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Rows of cell text, all rows must have equal width",
+          "name": "rows",
+          "required": false,
+          "schema": {
+            "description": "Rows of cell text, all rows must have equal width",
+            "items": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "type": "array"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "changed": {
+              "type": "boolean"
+            },
+            "document_id": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Insert, update, or delete a heading.",
+      "name": "word_heading",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Expected revision for changes",
+          "name": "expected_revision",
+          "required": true,
+          "schema": {
+            "description": "Expected revision for changes",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Operation",
+          "name": "action",
+          "required": true,
+          "schema": {
+            "description": "Operation",
+            "enum": [
+              "insert",
+              "update",
+              "delete"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Structured locator",
+          "name": "locator",
+          "required": false,
+          "schema": {
+            "description": "Structured locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Move target locator",
+          "name": "target",
+          "required": false,
+          "schema": {
+            "description": "Move target locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Text value",
+          "name": "text",
+          "required": false,
+          "schema": {
+            "description": "Text value",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Heading level 1..9",
+          "name": "level",
+          "required": false,
+          "schema": {
+            "description": "Heading level 1..9",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Table index",
+          "name": "table_index",
+          "required": false,
+          "schema": {
+            "description": "Table index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Row index",
+          "name": "row",
+          "required": false,
+          "schema": {
+            "description": "Row index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Column index",
+          "name": "column",
+          "required": false,
+          "schema": {
+            "description": "Column index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Rows of cell text, all rows must have equal width",
+          "name": "rows",
+          "required": false,
+          "schema": {
+            "description": "Rows of cell text, all rows must have equal width",
+            "items": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "type": "array"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "changed": {
+              "type": "boolean"
+            },
+            "document_id": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Create/read a basic table, set a cell, or insert/delete a row.",
+      "name": "word_table",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Expected revision for changes",
+          "name": "expected_revision",
+          "required": false,
+          "schema": {
+            "description": "Expected revision for changes",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Operation",
+          "name": "action",
+          "required": true,
+          "schema": {
+            "description": "Operation",
+            "enum": [
+              "create",
+              "read",
+              "set_cell",
+              "insert_row",
+              "delete_row",
+              "insert_column",
+              "delete_column"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Structured locator",
+          "name": "locator",
+          "required": false,
+          "schema": {
+            "description": "Structured locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Move target locator",
+          "name": "target",
+          "required": false,
+          "schema": {
+            "description": "Move target locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Text value",
+          "name": "text",
+          "required": false,
+          "schema": {
+            "description": "Text value",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Heading level 1..9",
+          "name": "level",
+          "required": false,
+          "schema": {
+            "description": "Heading level 1..9",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Table index",
+          "name": "table_index",
+          "required": false,
+          "schema": {
+            "description": "Table index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Row index",
+          "name": "row",
+          "required": false,
+          "schema": {
+            "description": "Row index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Column index",
+          "name": "column",
+          "required": false,
+          "schema": {
+            "description": "Column index",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Rows of cell text, all rows must have equal width",
+          "name": "rows",
+          "required": false,
+          "schema": {
+            "description": "Rows of cell text, all rows must have equal width",
+            "items": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "type": "array"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "changed": {
+              "type": "boolean"
+            },
+            "document_id": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            },
+            "rows": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Inspect image references, insert PNG/JPEG images, or delete one drawing instance. Deletion retains package media and relationships.",
+      "name": "word_image",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Image operation",
+          "name": "action",
+          "required": true,
+          "schema": {
+            "description": "Image operation",
+            "enum": [
+              "inspect",
+              "insert",
+              "delete"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Required for insert and delete",
+          "name": "expected_revision",
+          "required": false,
+          "schema": {
+            "description": "Required for insert and delete",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Paragraph locator for insert or image locator for delete",
+          "name": "locator",
+          "required": false,
+          "schema": {
+            "description": "Paragraph locator for insert or image locator for delete",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Workspace relative PNG or JPEG file path",
+          "name": "image_path",
+          "required": false,
+          "schema": {
+            "description": "Workspace relative PNG or JPEG file path",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Optional displayed width in millimeters",
+          "name": "width_mm",
+          "required": false,
+          "schema": {
+            "description": "Optional displayed width in millimeters",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Optional displayed height in millimeters",
+          "name": "height_mm",
+          "required": false,
+          "schema": {
+            "description": "Optional displayed height in millimeters",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Accessible description",
+          "name": "alt_text",
+          "required": false,
+          "schema": {
+            "description": "Accessible description",
+            "type": "string"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "changed": {
+              "type": "boolean"
+            },
+            "document_id": {
+              "type": "string"
+            },
+            "images": {
+              "items": {
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "revision": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "document_id"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Apply local paragraph and text-run formatting while leaving unrelated runs and style definitions intact.",
+      "name": "word_style",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Expected session revision",
+          "name": "expected_revision",
+          "required": true,
+          "schema": {
+            "description": "Expected session revision",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Paragraph locator",
+          "name": "locator",
+          "required": true,
+          "schema": {
+            "description": "Paragraph locator",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Operation",
+          "name": "action",
+          "required": false,
+          "schema": {
+            "description": "Operation",
+            "enum": [
+              "set"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Font family for text runs",
+          "name": "font",
+          "required": false,
+          "schema": {
+            "description": "Font family for text runs",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Text size in points",
+          "name": "font_size_pt",
+          "required": false,
+          "schema": {
+            "description": "Text size in points",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Set or clear bold",
+          "name": "bold",
+          "required": false,
+          "schema": {
+            "description": "Set or clear bold",
+            "type": "boolean"
+          }
+        },
+        {
+          "description": "Set or clear italic",
+          "name": "italic",
+          "required": false,
+          "schema": {
+            "description": "Set or clear italic",
+            "type": "boolean"
+          }
+        },
+        {
+          "description": "Six-digit RGB color",
+          "name": "color",
+          "required": false,
+          "schema": {
+            "description": "Six-digit RGB color",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Paragraph alignment",
+          "name": "alignment",
+          "required": false,
+          "schema": {
+            "description": "Paragraph alignment",
+            "enum": [
+              "left",
+              "center",
+              "right",
+              "justify",
+              "start",
+              "end"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Line spacing multiplier, 0.5 to 5",
+          "name": "line_spacing",
+          "required": false,
+          "schema": {
+            "description": "Line spacing multiplier, 0.5 to 5",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Space before paragraph in points",
+          "name": "paragraph_before_pt",
+          "required": false,
+          "schema": {
+            "description": "Space before paragraph in points",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Space after paragraph in points",
+          "name": "paragraph_after_pt",
+          "required": false,
+          "schema": {
+            "description": "Space after paragraph in points",
+            "type": "number"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "changed": {
+              "type": "boolean"
+            },
+            "document_id": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision",
+            "changed"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Update page dimensions, margins, and orientation for one section in millimeters.",
+      "name": "word_page",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Expected session revision",
+          "name": "expected_revision",
+          "required": true,
+          "schema": {
+            "description": "Expected session revision",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Section locator from word_info",
+          "name": "locator",
+          "required": false,
+          "schema": {
+            "description": "Section locator from word_info",
+            "properties": {},
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "description": "Section index when a locator is not supplied",
+          "name": "section_index",
+          "required": false,
+          "schema": {
+            "description": "Section index when a locator is not supplied",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Page width in millimeters",
+          "name": "width_mm",
+          "required": false,
+          "schema": {
+            "description": "Page width in millimeters",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Page height in millimeters",
+          "name": "height_mm",
+          "required": false,
+          "schema": {
+            "description": "Page height in millimeters",
+            "type": "number"
+          }
+        },
+        {
+          "description": "portrait or landscape",
+          "name": "orientation",
+          "required": false,
+          "schema": {
+            "description": "portrait or landscape",
+            "enum": [
+              "portrait",
+              "landscape"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Top margin in millimeters",
+          "name": "margin_top_mm",
+          "required": false,
+          "schema": {
+            "description": "Top margin in millimeters",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Right margin in millimeters",
+          "name": "margin_right_mm",
+          "required": false,
+          "schema": {
+            "description": "Right margin in millimeters",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Bottom margin in millimeters",
+          "name": "margin_bottom_mm",
+          "required": false,
+          "schema": {
+            "description": "Bottom margin in millimeters",
+            "type": "number"
+          }
+        },
+        {
+          "description": "Left margin in millimeters",
+          "name": "margin_left_mm",
+          "required": false,
+          "schema": {
+            "description": "Left margin in millimeters",
+            "type": "number"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "changed": {
+              "type": "boolean"
+            },
+            "document_id": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            },
+            "section_locator": {
+              "properties": {},
+              "type": "object"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision",
+            "changed",
+            "section_locator"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Read or update title, author, subject, keywords, and description.",
+      "name": "word_properties",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "read or update",
+          "name": "action",
+          "required": false,
+          "schema": {
+            "description": "read or update",
+            "enum": [
+              "read",
+              "update"
+            ],
+            "type": "string"
+          }
+        },
+        {
+          "description": "Expected revision for updates",
+          "name": "expected_revision",
+          "required": false,
+          "schema": {
+            "description": "Expected revision for updates",
+            "type": "integer"
+          }
+        },
+        {
+          "description": "Title",
+          "name": "title",
+          "required": false,
+          "schema": {
+            "description": "Title",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Author",
+          "name": "author",
+          "required": false,
+          "schema": {
+            "description": "Author",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Subject",
+          "name": "subject",
+          "required": false,
+          "schema": {
+            "description": "Subject",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Keywords",
+          "name": "keywords",
+          "required": false,
+          "schema": {
+            "description": "Keywords",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Description",
+          "name": "description",
+          "required": false,
+          "schema": {
+            "description": "Description",
+            "type": "string"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "author": {
+              "type": "string"
+            },
+            "changed": {
+              "type": "boolean"
+            },
+            "description": {
+              "type": "string"
+            },
+            "document_id": {
+              "type": "string"
+            },
+            "keywords": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "document_id",
+            "revision"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Save the working copy, optionally to a new path with a backup.",
+      "name": "word_save",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": true,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Optional destination path",
+          "name": "path",
+          "required": false,
+          "schema": {
+            "description": "Optional destination path",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Permit overwriting an existing target",
+          "name": "overwrite",
+          "required": false,
+          "schema": {
+            "description": "Permit overwriting an existing target",
+            "type": "boolean"
+          }
+        },
+        {
+          "description": "Write a backup of an existing target",
+          "name": "backup",
+          "required": false,
+          "schema": {
+            "description": "Write a backup of an existing target",
+            "type": "boolean"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "saved": {
+              "type": "boolean"
+            },
+            "sha256": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "saved"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    {
+      "description": "Validate ZIP, OPC references, and XML. Full schema and visual checks are not included.",
+      "name": "word_validate",
+      "parameters": [
+        {
+          "description": "Session ID",
+          "name": "document_id",
+          "required": false,
+          "schema": {
+            "description": "Session ID",
+            "type": "string"
+          }
+        },
+        {
+          "description": "Relative workspace path",
+          "name": "path",
+          "required": false,
+          "schema": {
+            "description": "Relative workspace path",
+            "type": "string"
+          }
+        }
+      ],
+      "return": {
+        "description": "Operation result",
+        "name": "result",
+        "schema": {
+          "properties": {
+            "diagnostics": {
+              "items": {
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "valid": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "valid",
+            "diagnostics"
+          ],
+          "type": "object"
+        }
+      }
+    }
+  ],
+  "info": {
+    "description": "Create, read, edit, validate, and save DOCX documents in a restricted workspace.",
+    "title": "Word OpenTool Server",
+    "version": "0.1.3"
+  },
+  "opentool": "1.0.0"
+}

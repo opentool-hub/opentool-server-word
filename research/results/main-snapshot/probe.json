@@ -1,0 +1,387 @@
+{
+  "alternate_prefix": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 0,
+      "text": "TARGET\nUNTOUCHED"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    }
+  },
+  "combined": {
+    "docx_rs": {
+      "body_children": 6,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "HEADER-SENTINEL\nTARGET\nHeading One\nHeading Two\nCELL-A\tCELL-B\n\nUNTOUCHED-BOLDUNTOUCHED-ITALIC\nFOOTER-SENTINEL"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "Heading One",
+        "Heading Two",
+        "CELL-A",
+        "CELL-B",
+        "",
+        "UNTOUCHED-BOLDUNTOUCHED-ITALIC"
+      ]
+    }
+  },
+  "complex_styles": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET\nUNTOUCHED-BOLDUNTOUCHED-ITALIC"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "UNTOUCHED-BOLDUNTOUCHED-ITALIC"
+      ]
+    }
+  },
+  "creation": {
+    "docx_rs": true,
+    "office_oxide": true,
+    "openooxml": "No public Document::new; use a minimal OPC template"
+  },
+  "cross_run": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "pre TARGET post\nUNTOUCHED-BOLDUNTOUCHED-ITALIC"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "pre TARGET post",
+        "UNTOUCHED-BOLDUNTOUCHED-ITALIC"
+      ]
+    }
+  },
+  "field_boundary": {
+    "docx_rs": {
+      "body_children": 1,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "error": "complex content refused"
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET"
+      ]
+    }
+  },
+  "header_footer": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "HEADER-SENTINEL\nTARGET\nUNTOUCHED\nFOOTER-SENTINEL"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    }
+  },
+  "headings": {
+    "docx_rs": {
+      "body_children": 3,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET\nHeading One\nHeading Two"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "Heading One",
+        "Heading Two"
+      ]
+    }
+  },
+  "id_cross_run": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "pre TARGET post\nUNTOUCHED-BOLDUNTOUCHED-ITALIC"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "paragraph \"00000001\" is not a plain single-run paragraph"
+      },
+      "read": true,
+      "text": [
+        "pre TARGET post",
+        "UNTOUCHED-BOLDUNTOUCHED-ITALIC"
+      ]
+    }
+  },
+  "id_plain": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET\nUNTOUCHED"
+    },
+    "openooxml": {
+      "edit": {
+        "ok": true
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    }
+  },
+  "image": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        ""
+      ]
+    }
+  },
+  "plain": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET\nUNTOUCHED"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    }
+  },
+  "protocol": {
+    "has_error_null": false,
+    "matches_spec_jsonrpc": false,
+    "sdk_accepts_spec_request": true,
+    "sdk_success_response": {
+      "id": "probe",
+      "jsonrpc": "2.0.0",
+      "result": {
+        "ok": true
+      }
+    }
+  },
+  "tab_boundary": {
+    "docx_rs": {
+      "body_children": 1,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 0
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TA\tRGET"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TA\tRGET"
+      ]
+    }
+  },
+  "table": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET\nCELL-A\tCELL-B"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "CELL-A",
+        "CELL-B"
+      ]
+    }
+  },
+  "unknown_xml": {
+    "docx_rs": {
+      "body_children": 2,
+      "edit": "append paragraph",
+      "read": true
+    },
+    "local_patch_spike": {
+      "noop_exact": true,
+      "replacements": 1
+    },
+    "office_oxide": {
+      "read": true,
+      "replacements": 1,
+      "text": "TARGET\nUNTOUCHED"
+    },
+    "openooxml": {
+      "edit": {
+        "error": "no target paragraph id"
+      },
+      "read": true,
+      "text": [
+        "TARGET",
+        "UNTOUCHED"
+      ]
+    }
+  }
+}

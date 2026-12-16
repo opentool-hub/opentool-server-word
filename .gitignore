@@ -1,0 +1,9 @@
+.DS_Store
+/target/
+/build/
+/*.ots
+/workspace/
+.research-cache/
+research/probe/target/
+research/results/output/
+__pycache__/

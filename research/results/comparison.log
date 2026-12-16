@@ -1,0 +1,6 @@
+openooxml noop files 14 all parts identical 6 opaque retained 2 malformed XML files 0
+office_oxide noop files 14 all parts identical 0 opaque retained 2 malformed XML files 0
+docx_rs noop files 14 all parts identical 0 opaque retained 0 malformed XML files 1
+local_patch_spike noop files 13 all parts identical 13 opaque retained 2 malformed XML files 0
+Full results: research/results/comparison.json
+Spike package-preservation and observed-library-behavior assertions passed

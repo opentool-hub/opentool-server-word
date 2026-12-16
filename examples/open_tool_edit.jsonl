@@ -1,0 +1,3 @@
+{"jsonrpc":"2.0","method":"word_create","params":{"path":"agent-output.docx","title":"Agent document","author":"OpenTool Agent","overwrite":false},"id":"create-1"}
+{"jsonrpc":"2.0","method":"word_paragraph","params":{"document_id":"REPLACE_WITH_DOCUMENT_ID","action":"append","expected_revision":0,"text":"A paragraph written by the agent."},"id":"paragraph-1"}
+{"jsonrpc":"2.0","method":"word_save","params":{"document_id":"REPLACE_WITH_DOCUMENT_ID","backup":false},"id":"save-1"}

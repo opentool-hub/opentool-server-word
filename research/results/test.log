@@ -1,0 +1,13 @@
+   Compiling word-engine-probe v0.1.0 (./research/probe)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.34s
+     Running unittests src/main.rs (research/probe/target/debug/deps/word_engine_probe-d2c87075d5e5d36a)
+
+running 5 tests
+test patch::tests::empty_search_is_refused ... ok
+test patch::tests::fields_are_refused ... ok
+test patch::tests::tab_is_a_barrier ... ok
+test patch::tests::across_runs_preserves_markup_and_escapes ... ok
+test patch::tests::repeated_and_entity_matches ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

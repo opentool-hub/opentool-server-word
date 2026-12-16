@@ -1,0 +1,13 @@
+# args
+ARG BUILD_TOOL_NAME=opentool-server-word
+
+# build
+RUN cargo build --locked --release
+RUN mkdir -p build
+RUN cp target/release/$BUILD_TOOL_NAME build/$BUILD_TOOL_NAME
+
+# run
+ENV OPENTOOL_WORKSPACE=./workspace
+WORKDIR build
+ENTRYPOINT ["./$BUILD_TOOL_NAME"]
+CMD []

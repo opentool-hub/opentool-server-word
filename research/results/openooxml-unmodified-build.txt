@@ -1,0 +1,22 @@
+Environment: aarch64-apple-darwin, rustc 1.95.0 (59807616e 2026-04-14)
+Source snapshot: openooxml/betteroffice b312d8c, workspace version 0.5.1
+Command: cargo build --manifest-path research/probe/Cargo.toml
+Result: exit 101
+
+error[E0658]: use of unstable library feature `isolate_most_least_significant_one`
+  --> crates/docx-edit/src/resident_geometry.rs:507:28
+507 |             index += index.isolate_lowest_one();
+
+The subsequent fidelity probe uses an explicit one-line portability patch:
+- index += index.isolate_lowest_one();
++ index += index & index.wrapping_neg();
+
+This is not evidence that the unmodified upstream compiles on this toolchain.
+No dependency source changes other than this line were made for the probe.
+
+Published-crate verification (same environment):
+betteroffice-docx = "=0.5.1", from crates.io, with no patches.
+Result: exit 101, identical E0658 at betteroffice-docx-edit-0.5.1/src/resident_geometry.rs:507.
+Final published-crate probe uses [patch.crates-io] for a local copy of that
+single transitive crate with the same one-line replacement. The original
+Cargo registry source is not modified.
